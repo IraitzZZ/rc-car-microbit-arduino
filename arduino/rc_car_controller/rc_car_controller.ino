@@ -13,7 +13,7 @@
  * - 2 Motores DC
  * - Módulo RF 433MHz (opcional, si no se usa Bluetooth)
  *
- * Autor: Tu Nombre
+ * Autor: Iraitz
  * Licencia: MIT
  */
 
