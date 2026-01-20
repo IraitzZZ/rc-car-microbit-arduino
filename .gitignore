@@ -1,0 +1,77 @@
+# Archivos y carpetas a ignorar en el proyecto de Coche RC con micro:bit y Arduino
+
+# Archivos generados por Arduino
+*.hex
+*.elf
+*.log
+*.eep
+*.lss
+*.sym
+*.map
+
+# Archivos temporales
+*.tmp
+*.temp
+*~
+
+# Archivos del sistema operativo
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Archivos de Python (micro:bit)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Archivos MakeCode
+*.pyc
+
+# Archivos de configuración de IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Archivos de documentación generados
+*.pdf
+*.odt
+*.docx
+*.doc
+
+# Fotos y videos grandes (para no inflar el repo)
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.mp4
+*.avi
+*.mov
+
+# Carpetas de construcción y temporales
+build/
+dist/
+out/
+
+# Logs
+logs/
+*.log
+
+# Backup files
+*.bak
+*.backup
+
+# Archivos comprimidos
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
